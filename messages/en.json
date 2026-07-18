@@ -1,0 +1,38 @@
+{
+  "Navbar": {
+    "login": "Log in",
+    "logout": "Sign out",
+    "profile": "Profile & Settings",
+    "home": "Home"
+  },
+  "Login": {
+    "title": "Welcome to TrendMind AI",
+    "subtitle": "Sign in or create an account to get started",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@example.com",
+    "emailButton": "Continue with email",
+    "googleButton": "Continue with Google",
+    "checkEmailTitle": "Check your email",
+    "checkEmailText": "We sent a magic link to {email}. Click the link in the email to log in.",
+    "cooldownText": "Resend in {seconds}s",
+    "errorInvalidEmail": "Please enter a valid email address.",
+    "errorRateLimit": "Too many requests. Please wait a moment before trying again.",
+    "errorGeneric": "An error occurred. Please try again.",
+    "welcomeBack": "Welcome back!",
+    "welcome": "Welcome to TrendMind AI!"
+  },
+  "Interests": {
+    "title": "What are you interested in?",
+    "subtitle": "Select 3–5 categories",
+    "technology": "Technology",
+    "gaming": "Gaming",
+    "travel": "Travel",
+    "business": "Business",
+    "fitness": "Fitness",
+    "education": "Education",
+    "entertainment": "Entertainment",
+    "food": "Food",
+    "science": "Science",
+    "next": "Next"
+  }
+}

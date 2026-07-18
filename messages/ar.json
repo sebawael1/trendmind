@@ -1,0 +1,38 @@
+{
+  "Navbar": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "profile": "الملف الشخصي والإعدادات",
+    "home": "الرئيسية"
+  },
+  "Login": {
+    "title": "مرحباً بك في TrendMind AI",
+    "subtitle": "سجل الدخول أو أنشئ حساباً للبدء",
+    "emailLabel": "البريد الإلكتروني",
+    "emailPlaceholder": "name@example.com",
+    "emailButton": "المتابعة باستخدام البريد",
+    "googleButton": "المتابعة باستخدام Google",
+    "checkEmailTitle": "تحقق من بريدك الإلكتروني",
+    "checkEmailText": "لقد أرسلنا رابط تسجيل الدخول إلى {email}. اضغط على الرابط في الرسالة للدخول.",
+    "cooldownText": "إعادة الإرسال بعد {seconds} ثانية",
+    "errorInvalidEmail": "يرجى إدخال بريد إلكتروني صحيح.",
+    "errorRateLimit": "طلبات كثيرة جداً. يرجى الانتظار قليلاً قبل المحاولة مرة أخرى.",
+    "errorGeneric": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "welcomeBack": "مرحباً بعودتك!",
+    "welcome": "مرحباً بك في TrendMind AI!"
+  },
+  "Interests": {
+    "title": "ما الذي تهتم به؟",
+    "subtitle": "اختر من 3 إلى 5 فئات",
+    "technology": "التقنية",
+    "gaming": "الألعاب",
+    "travel": "السفر",
+    "business": "الأعمال",
+    "fitness": "اللياقة",
+    "education": "التعليم",
+    "entertainment": "الترفيه",
+    "food": "الطعام",
+    "science": "العلوم",
+    "next": "التالي"
+  }
+}
